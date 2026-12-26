@@ -1,0 +1,6 @@
+__pycache__/
+cached-*
+dawes-*.zip
+*.csv
+*.json
+.ipynb_checkpoints/
